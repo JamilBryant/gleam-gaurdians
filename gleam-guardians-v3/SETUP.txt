@@ -1,0 +1,1 @@
+Deploy index.html and logo.webp to your static host. FormSubmit is configured for gleamgaurdians@gmail.com. Activate the address using the confirmation email from FormSubmit, then send a test inquiry from the deployed site and verify inbox delivery before launch. No delivery test has been performed. The form uses a honeypot and provider spam controls.
